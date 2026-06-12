@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte</title>
+    <style>
+        /* Fonte e reset básico */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f7f4; /* Verde muito suave */
+            color: #333;
+        }
+
+        header {
+            background: #a8d5ba; /* Verde suave */
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #8bb394;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2d6a4f;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #cde7d0;
+            padding: 10px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2d6a4f;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        nav a:hover {
+            color: #1b4332;
+            transform: scale(1.1);
+        }
+
+        main {
+            padding: 30px;
+            text-align: center;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #2d6a4f;
+        }
+
+        p {
+            max-width: 600px;
+            margin: 10px auto;
+            line-height: 1.6;
+        }
+
+        .interactive-button {
+            background: #ffe5b4; /* Laranja suave */
+            border: 2px solid #f9c784;
+            padding: 12px 25px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background 0.3s, transform 0.2s;
+            margin-top: 15px;
+        }
+
+        .interactive-button:hover {
+            background: #ffd699;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #a8d5ba;
+            padding: 20px;
+            text-align: center;
+            border-top: 3px solid #8bb394;
+        }
+
+        /* Cards informativos */
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px;
+            display: inline-block;
+            width: 250px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #2d6a4f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Agro Forte</h1>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre Agro Forte</h2>
+            <p>Agro Forte é um projeto dedicado a fortalecer a agricultura sustentável, promovendo práticas eficientes, ecológicas e economicamente viáveis para produtores rurais de todo o país.</p>
+            <button class="interactive-button" onclick="alert('Obrigado por conhecer Agro Forte!')">Saiba Mais</button>
+        </section>
+
+        <section id="beneficios">
+            <h2>Benefícios</h2>
+            <div class="card">
+                <h3>Produtividade</h3>
+                <p>O uso de técnicas modernas aumenta a produtividade de forma sustentável.</p>
+            </div>
+            <div class="card">
+                <h3>Meio Ambiente</h3>
+                <p>Práticas ecológicas preservam o solo e a biodiversidade local.</p>
+            </div>
+            <div class="card">
+                <h3>Economia</h3>
+                <p>Produtores economizam recursos e reduzem desperdícios de forma eficiente.</p>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato conosco para saber como Agro Forte pode ajudar na sua produção agrícola!</p>
+            <button class="interactive-button" onclick="alert('Formulário de contato ainda em desenvolvimento!')">Enviar Mensagem</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agro Forte. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
